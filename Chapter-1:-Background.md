@@ -24,4 +24,10 @@ The code is generated in Fortran-77 with parallel processing capabilities. The e
 * Isopycnal advection of tracer due to meso-scales
 * Surface vertical mixing based on KPP scheme
 
+The grids have following features.
+* B-grid structure
+* Polar grids with FFT filtering for high wave numbers in the Artic region
+* Z-level vertical grids
+* Partial cell for bottom boundary to adjust mass conservation
+![Grids](https://www.valsala-orl.net/Files/Image/OTTM.gif)
 
