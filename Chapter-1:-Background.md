@@ -32,3 +32,5 @@ The grids have following features.
 ![Grids](https://www.valsala-orl.net/Files/Image/OTTM.gif)
 
 (**Figure-1**: Ideal Tracer evolution in a sphere rotation case. Surface velocities are assumed as surface speed of a sphere rotation with respect to an axis. The velocities are non-convergent in this case. The ideal tracer of a Gaussian shape is initialised and allowed to evolve with the 'sphere rotation' currents.)
+
+A design and validation of OTTM can be found here ([Valsala et al., 2018](https://journals.ametsoc.org/doi/full/10.1175/2007JCLI2018.1))
