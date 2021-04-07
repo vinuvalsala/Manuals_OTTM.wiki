@@ -1,6 +1,6 @@
 **Chapter-2: Subroutines**
 
-[adjoint.F]() \
+[adjoint.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/adjoint.F) \
 advection.F \
 asselin_robert.F \
 barov.F \
