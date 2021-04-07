@@ -31,3 +31,4 @@ The grids have following features.
 * Partial cell for bottom boundary to adjust mass conservation
 ![Grids](https://www.valsala-orl.net/Files/Image/OTTM.gif)
 
+Ideal Tracer evolution in a sphere rotation case. Surface velocities are assumed as surface speed of a sphere rotation with respect to an axis. The velocities are non-convergent in this case. The ideal tracer of a Gaussian shape is initialised and allowed to evolve with the 'sphere rotation' currents.
