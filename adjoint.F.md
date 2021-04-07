@@ -7,3 +7,4 @@ This routine is for the adjoint data assimilation of surface ocean pCO2 observat
 * finds the corrected initial condition and run the forward run as iteration
 * repeat the forward-adjoint runs until solution converges 
 
+This routine works only in the data assimilation mode. This is a specific routine and not used in regular OTTM tracer evolution cases.
