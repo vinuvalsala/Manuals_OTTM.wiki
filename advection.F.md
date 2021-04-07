@@ -1,0 +1,35 @@
+**advection.F**
+
+This routine calculates the horizontal advection tendencies of tracer using mean and
+bolus velocities.
+
+Dependencies:
+ * velocity.F
+ * grids.F
+ * shape_japan.F
+
+* adv_fe = advection velocity at east face of the cell
+* adv_fw = advection velocity at west face of the cell
+* adv_fn = advection velocity at north face of the cell
+* adv_fs = advection velocity at south face of the cell
+* adv_ft = advection velocity at top face of the cell
+* adv_fb = advection velocity at bottom face of the cell
+
+* ADV_U = advection tendencies in zonal direction
+* ADV_V = advection tendencies in meridional direction
+* ADV_W = advection tendencies in vertical direction
+
+* ADV_U_iso = advection tendencies in zonal direction due to bolus velocities
+* ADV_V_iso = advection tendencies in meridional direction due to bolus velocities
+* ADV_W_iso = advection tendencies in vertical direction due to bolus velocities
+
+Advection is calculated in 'flux form'. In the B-grid configuration the adv_fe is the product of averaged tracer at right and left side of the tracer grid multiplied with averaged zonal velocity from top and bottom side of the velcoity grid.
+
+
+
+
+
+
+
+
+
