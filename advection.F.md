@@ -8,6 +8,8 @@ Dependencies:
  * grids.F
  * shape_japan.F
 
+Variables:
+
 * adv_fe = advection velocity at east face of the cell
 * adv_fw = advection velocity at west face of the cell
 * adv_fn = advection velocity at north face of the cell
