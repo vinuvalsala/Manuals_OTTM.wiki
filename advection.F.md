@@ -25,7 +25,7 @@ Variables:
 * ADV_V_iso = advection tendencies in meridional direction due to bolus velocities
 * ADV_W_iso = advection tendencies in vertical direction due to bolus velocities
 
-Advection is calculated in 'flux form'. In the B-grid configuration the adv_fe is the product of averaged tracer at right and left side of the tracer grid multiplied with averaged zonal velocity from top and bottom side of the velcoity grid.
+Advection is calculated in 'flux form'. In the B-grid configuration the adv_fe is the product of averaged tracer at right and left side of the mid-way point of tracer grid multiplied with averaged zonal velocity from top and bottom of mid-way point of the velocity grid.
 
 
 
