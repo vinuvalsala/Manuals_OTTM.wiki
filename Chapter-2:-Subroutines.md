@@ -11,7 +11,7 @@
 [create_mask.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/create_mask.F) \
 [daily_wind.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/daily_wind.F) \
 [density.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/density.F) \
-density_depth_integral.F \
+[density_depth_integral.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/density_depth_integral.F) \
 depth_integral.F \
 diffusion.F \
 gent-mcwilliams_tod.F \
