@@ -9,7 +9,7 @@ where uvel_read(i,k,j) is the u-velocity grids. lmask(i,k,j) is initialized as 0
 Further, it is reset to 1.0 for those values if u-velocity is non-zero.
 
 OTTM is in a B-grid configuration. The tracer mask file tmask(i,k,j) is found as follows.
-At first the u-velocity advection, and v-velocity advection at either size of the tracer grid cell faces
+At first, the u-velocity advection and v-velocity advection at either side of the tracer grid cell faces
 are calculated (both east-west and north-south). Then the vertical velocity convergence is calculated.
 If convergence is non-zero the tracer mask is kept as 1.0 else 0.0.
 
