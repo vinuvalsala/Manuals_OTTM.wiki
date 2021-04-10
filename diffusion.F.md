@@ -16,3 +16,7 @@ This routine calculates the Laplacian horizontal diffusion of the tracer.
 * DIFF_U = diffusion flux tendencies in zonal direction
 * DIFF_V = diffusion flux tendencies in meridional direction
 * DIFF_W = diffusion flux tendencies in vertical direction
+
+If the isopycnal mixing is enabled the DIFF_U, _V, _W variables are added with tendencies of diffusion due to isopycnal mixing components too.
+
+
