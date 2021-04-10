@@ -8,7 +8,7 @@
 [boudary_layer_h.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/boudary_layer_h.F) \
 [bryan_levis_vertical.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/bryan_levis_vertical.F) \
 [check_jobstatus.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/check_jobstatus.F) \
-create_mask.F \
+[create_mask.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/create_mask.F) \
 daily_wind.F \
 density.F \
 density_depth_integral.F \
