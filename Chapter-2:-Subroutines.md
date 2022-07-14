@@ -14,7 +14,7 @@
 [density_depth_integral.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/density_depth_integral.F) \
 [depth_integral.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/depth_integral.F) \
 [diffusion.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/diffusion.F) \
-gent-mcwilliams_tod.F \
+[gent-mcwilliams_tod.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/diffusion.F)\
 grids.F \
 implicit_vmix.F \
 initial.F \
