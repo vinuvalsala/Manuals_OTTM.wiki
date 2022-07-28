@@ -6,5 +6,7 @@ Dependencies
 
 * inverse
 * multip
-
+* max_min_tracer
+* dgetrf
+* dgetri
 
