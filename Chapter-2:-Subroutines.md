@@ -18,7 +18,7 @@
 [grids.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/grids.F) \
 [implicit_vmix.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/implicit_vmix.F) \
 [initial.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/initial.F) \
-interp_linear.F \
+[interp_linear.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/interp_linear.F) \
 kpp_0.3.F \
 main.F \
 max_min_blg.F \
