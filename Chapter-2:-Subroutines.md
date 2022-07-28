@@ -17,7 +17,7 @@
 [gent-mcwilliams_tod.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/gent-mcwilliams_tod.F)\
 [grids.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/grids.F) \
 [implicit_vmix.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/implicit_vmix.F) \
-initial.F \
+[initial.F](https://github.com/vinuvalsala/Manuals_OTTM/wiki/initial.F) \
 interp_linear.F \
 kpp_0.3.F \
 main.F \
